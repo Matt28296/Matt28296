@@ -10,7 +10,7 @@ I treat multi-agent engineering as an organizational and verification problem: s
 
 - **[`assistant-layer`](https://github.com/Matt28296/assistant-layer) & [`head-orchestrator`](https://github.com/Matt28296/head-orchestrator)** — Paired operating templates for running a persistent multi-agent fleet over a Git-backed coordination bus: authority boundaries, append-only seat lanes, stall detection, and **[21 production failure laws (`docs/LAWS.md`)](https://github.com/Matt28296/assistant-layer/blob/main/docs/LAWS.md)** learned from real outages.
 - **[`3D-Printing-Agent-Network`](https://github.com/Matt28296/3D-Printing-Agent-Network) (MK3 AutoPrint)** — 14-agent CAD-to-SD-card manufacturing pipeline (`build123d` parametric CAD → PrusaSlicer CLI → deterministic Python G-code thermal/bounds validator → hook-enforced SHA-256 human approval gate).
-- **[`Hardware-Agent-Network`](https://github.com/Matt28296/Hardware-Agent-Network)** — 20-agent hardware engineering organization (chief architect, independent Opus design review board, 14 domain specialists, 4 bounded workers) with stage gates, 19 ADRs, parametric STEP/3MF CAD, and a fuzz-tested C/Ed25519 NFC payload library.
+- **`Hardware-Agent-Network`** — 20-agent hardware engineering organization (chief architect, independent Opus design review board, 14 domain specialists, 4 bounded workers) with stage gates, 19 ADRs, parametric STEP/3MF CAD, and a fuzz-tested C/Ed25519 NFC payload library.
 
 ### Active Private Builds
 
